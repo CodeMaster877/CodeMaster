@@ -1,0 +1,239 @@
+body {
+    background-color: #111;
+    font-family: sans-serif;
+}
+
+.links {
+    list-style-type: none;
+    display: inline-flex;
+    margin-left: 250px;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+}
+
+.cm .mas {
+    color: rgb(169, 110, 0);
+}
+
+.cm {
+    float: left;
+    margin-top: 0%;
+    font-size: 45px;
+}
+
+.links li {
+    margin-left: 40px;
+
+}
+
+.intro {
+    margin-top: 110px;
+    margin-right: 100px;
+    line-height: 45px;
+    color: white;
+    font-size: 40px;
+    margin-left: 25px;
+}
+
+.code {
+    color: rgb(0, 30, 255);
+    text-decoration: solid;
+
+}
+
+.img {
+    width: 200px;
+    height: 100px;
+    float: right;
+    margin-top: 10000px;
+}
+
+.con {
+    text-decoration: none;
+    color: white;
+    border: 2px solid rgb(0, 255, 251);
+    padding: 10px;
+    margin: 70px;
+    padding: 15px 40px;
+    border: none;
+    outline: none;
+    color: #fff;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 12px;
+}
+
+.con::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #333;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+.con::before {
+    content: "";
+    background: linear-gradient(45deg, #FF0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #ff00c8, #FF0000);
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 600%;
+    z-index: -1;
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    filter: blur(8px);
+    animation: glowing 20s linear infinite;
+    transition: opacity .3s ease-in-out;
+    border-radius: 10px;
+    opacity: 1;
+}
+
+@keyframes glowing {
+    0% {
+        background-position: 0 0;
+    }
+
+    50% {
+        background-position: 400% 0;
+    }
+
+    100% {
+        background-position: 0 0;
+    }
+
+}
+
+.con:active::after {
+    background: transparent;
+}
+
+.con:active {
+    color: #000;
+    font-weight: bold;
+}
+
+.con:hover::before {
+    opacity: 1;
+}
+
+.links a:hover {
+    color: orange;
+    text-decoration: solid;
+}
+
+.links #he {
+    color: rgb(103, 102, 102);
+}
+
+
+.projectone {
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgb(0, 255, 17);
+    width: 400px;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    margin-left: 350px;
+}
+
+.projectone h1 {
+    color: rgb(209, 136, 0);
+}
+
+.ject {
+    color: rgb(255, 255, 255);
+}
+
+#project {
+    text-align: center;
+}
+
+.adonay {
+    width: 200px;
+    height: 200px;
+    float: left;
+    margin: 5px;
+}
+
+.data {
+    margin: 20px;
+    margin-left: 20px;
+    color: white;
+}
+
+.me {
+    color: orange;
+}
+
+.adout {
+    color: white;
+}
+
+#about h1 {
+    text-align: center;
+}
+
+
+.loc {
+    background-color: white;
+    width: 200px;
+    height: 100px;
+    padding: 30px;
+    box-shadow: 0 4px 8px 0 white;
+    box-sizing: content-box;
+}
+
+.info {
+    color: rgba(255, 166, 0, 0.347);
+}
+
+.co {
+    text-align: center;
+}
+
+#contact {
+    color: white;
+}
+
+.person {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.person {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.person a {
+    display: inline-block;
+    margin: 0 8px; /* space between icons */
+}
+
+.person img {
+    width: 35px;      /* small size */
+    height: 35px;
+    border-radius: 50%; /* make circular */
+    object-fit: cover;  /* crop nicely */
+    border: 2px solid #ddd;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.person img:hover {
+    transform: scale(1.1);
+    border-color: #ffcc00;
+}
+
+.person footer {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #aaa;
+}
